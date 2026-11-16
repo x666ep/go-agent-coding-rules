@@ -1,0 +1,14 @@
+{
+  "name": "go-agent-coding-rules",
+  "description": "Правила для агентов, которые проектируют и ревьюят Go-сервисы",
+  "owner": {
+    "name": "x666ep"
+  },
+  "plugins": [
+    {
+      "name": "go-agent-coding-rules",
+      "source": "./",
+      "description": "Скилл service-design: правила проектирования бэкенд-сервисов на Go"
+    }
+  ]
+}

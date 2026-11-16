@@ -1,0 +1,10 @@
+{
+  "name": "go-agent-coding-rules",
+  "description": "Правила проектирования бэкенд-сервисов на Go для агентов: модули, слои, домен, хранилище, ошибки, интеграции, безопасность, наблюдаемость",
+  "author": {
+    "name": "x666ep"
+  },
+  "repository": "https://github.com/x666ep/go-agent-coding-rules",
+  "license": "MIT",
+  "keywords": ["go", "architecture", "ddd", "clean-architecture", "grpc", "service-design"]
+}
